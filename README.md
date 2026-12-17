@@ -8,4 +8,4 @@ Android head-unit app with Apple CarPlay and Android Auto (through a Carlinkit-s
 
 Open that link in the head unit's browser, then open the downloaded file and allow "install unknown apps" when asked.
 
-Version 2.0: home dashboard with weather and speed, background music with steering-wheel buttons, equalizer, internet radio, video player, reverse camera with parking lines, speedometer and trip computer, app drawer and day/night themes.
+Version 2.1: new frosted-glass design (day and night). Also includes: home dashboard with weather and speed, background music with steering-wheel buttons, equalizer, internet radio, video player, reverse camera with parking lines, speedometer and trip computer, app drawer and day/night themes.
